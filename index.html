@@ -1,0 +1,1924 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VÉRA — Selección Esencial</title>
+
+  <!-- Tipografía editorial de lujo (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+
+  <style data-stitch-css-vh="8d4fe84e92c32899===
+    /* ==========================================================================
+       1. VARIABLES DE DISEÑO (Personaliza colores, fuentes y espacios aquí)
+       ========================================================================== */
+    :root {
+      /* Colores principales */
+      --color-fondo: #FAF9F6;           /* Papel alabastro cálido */
+      --color-superficie: #FFFFFF;      /* Blanco puro para tarjetas */
+      --color-piedra: #F2EFE9;          /* Fondo suave para imágenes y acentos */
+      --color-tinta: #141413;           /* Negro carbón profundo para textos */
+      --color-tinta-suave: #5C5852;     /* Gris cálido para descripciones */
+      --color-borde: #E6E2DA;           /* Líneas divisorias sutiles */
+      --color-acento: #6E583E;          /* Bronce oscuro de alto contraste */
+
+      /* Tipografía */
+      --font-editorial: &#39;Cormorant Garamond&#39;, Georgia, serif;
+      --font-cuerpo: &#39;Plus Jakarta Sans&#39;, -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Espaciado y medidas */
+      --ancho-maximo: 1200px;
+      --espacio-seccion: clamp(4rem, 7vw, 6.5rem);
+      --radio-borde: 2px;
+      --transicion: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       2. REINICIO Y ESTILOS BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--color-fondo);
+      color: var(--color-tinta);
+      font-family: var(--font-cuerpo);
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contenedor {
+      width: 100%;
+      max-width: var(--ancho-maximo);
+      margin: 0 auto;
+      padding-left: clamp(1.25rem, 4vw, 3rem);
+      padding-right: clamp(1.25rem, 4vw, 3rem);
+    }
+
+    .etiqueta-editorial {
+      font-family: var(--font-cuerpo);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-acento);
+    }
+
+    /* ==========================================================================
+       3. ENCABEZADO / NAVEGACIÓN MINIMALISTA
+       ========================================================================== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 249, 246, 0.94);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .header-contenido {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 1.5rem;
+    }
+
+    .marca {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .marca-texto {
+      font-family: var(--font-editorial);
+      font-size: 1.75rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      line-height: 1;
+    }
+
+    .nav-lista {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 2.25rem;
+    }
+
+    .nav-enlace {
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-tinta-suave);
+      transition: color var(--transicion);
+    }
+
+    .nav-enlace:hover {
+      color: var(--color-tinta);
+    }
+
+    /* ==========================================================================
+       4. PORTADA (HERO)
+       ========================================================================== */
+    .hero {
+      padding-top: clamp(3rem, 6vw, 5rem);
+      padding-bottom: var(--espacio-seccion);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .hero-texto {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .hero-titulo {
+      font-family: var(--font-editorial);
+      font-size: clamp(2.6rem, 4.8vw, 4.25rem);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--color-tinta);
+    }
+
+    .hero-titulo em {
+      font-style: italic;
+      color: var(--color-acento);
+    }
+
+    .hero-descripcion {
+      font-size: 1rem;
+      color: var(--color-tinta-suave);
+      max-width: 44ch;
+      line-height: 1.75;
+    }
+
+    .hero-acciones {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .boton-principal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.95rem 2rem;
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: 1px solid var(--color-tinta);
+      border-radius: var(--radio-borde);
+      transition: background-color var(--transicion), color var(--transicion);
+      cursor: pointer;
+    }
+
+    .boton-principal:hover {
+      background-color: transparent;
+      color: var(--color-tinta);
+    }
+
+    .hero-nota {
+      font-size: 0.8rem;
+      color: var(--color-tinta-suave);
+    }
+
+    .hero-imagen-marco {
+      background-color: var(--color-piedra);
+      border: 1px solid var(--color-borde);
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+    }
+
+    .hero-imagen-marco img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ==========================================================================
+       5. SECCIÓN DE CATEGORÍAS
+       ========================================================================== */
+    .categorias {
+      padding-top: var(--espacio-seccion);
+      padding-bottom: var(--espacio-seccion);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .seccion-cabecera {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .seccion-titulo {
+      font-family: var(--font-editorial);
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-top: 0.5rem;
+    }
+
+    .seccion-subtitulo {
+      font-size: 0.92rem;
+      color: var(--color-tinta-suave);
+      max-width: 42ch;
+    }
+
+    .categorias-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--color-borde);
+      border-left: 1px solid var(--color-borde);
+    }
+
+    .categoria-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.75rem;
+      padding: clamp(1.75rem, 3vw, 2.75rem);
+      background-color: var(--color-superficie);
+      border-right: 1px solid var(--color-borde);
+      border-bottom: 1px solid var(--color-borde);
+      transition: background-color var(--transicion);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .categoria-item:hover {
+      background-color: var(--color-piedra);
+    }
+
+    .categoria-numero {
+      font-family: var(--font-editorial);
+      font-size: 1.1rem;
+      color: var(--color-acento);
+    }
+
+    .categoria-nombre {
+      font-family: var(--font-editorial);
+      font-size: 1.75rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .categoria-desc {
+      font-size: 0.88rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.6;
+    }
+
+    .categoria-enlace {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-tinta);
+    }
+
+    /* ==========================================================================
+       6. CATÁLOGO DE PRODUCTOS (10 Esenciales)
+       ========================================================================== */
+    .catalogo {
+      padding-top: var(--espacio-seccion);
+      padding-bottom: var(--espacio-seccion);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    /* Filtros de categoría */
+    .filtros {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .filtro-btn {
+      padding: 0.6rem 1.25rem;
+      background-color: transparent;
+      color: var(--color-tinta-suave);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio-borde);
+      font-family: var(--font-cuerpo);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all var(--transicion);
+    }
+
+    .filtro-btn:hover,
+    .filtro-btn.activo {
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+      border-color: var(--color-tinta);
+    }
+
+    /* Rejilla de productos */
+    .productos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem 2rem;
+    }
+
+    .producto-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--color-superficie);
+      border: 1px solid var(--color-borde);
+      transition: border-color var(--transicion);
+    }
+
+    .producto-card:hover {
+      border-color: var(--color-tinta);
+    }
+
+    .producto-card.oculto {
+      display: none;
+    }
+
+    .producto-imagen-wrap {
+      background-color: var(--color-piedra);
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .producto-imagen-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .producto-card:hover .producto-imagen-wrap img {
+      transform: scale(1.03);
+    }
+
+    .producto-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 1.5rem;
+      gap: 0.75rem;
+    }
+
+    .producto-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .producto-categoria {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-acento);
+    }
+
+    .producto-plataforma {
+      font-size: 0.68rem;
+      color: var(--color-tinta-suave);
+    }
+
+    .producto-titulo {
+      font-family: var(--font-editorial);
+      font-size: 1.45rem;
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--color-tinta);
+    }
+
+    .producto-descripcion {
+      font-size: 0.875rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .boton-producto {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-top: 0.75rem;
+      padding: 0.85rem 1.25rem;
+      background-color: transparent;
+      color: var(--color-tinta);
+      border: 1px solid var(--color-tinta);
+      border-radius: var(--radio-borde);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background-color var(--transicion), color var(--transicion);
+    }
+
+    .boton-producto:hover {
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+    }
+
+    /* ==========================================================================
+       6.1 APARTADO DE RECOMENDACIÓN PERSONALIZADA (&#34;¿No encontraste tu producto?&#34;)
+       ========================================================================== */
+    .solicitud-personalizada {
+      padding-top: clamp(3rem, 5vw, 4.25rem);
+      padding-bottom: clamp(3rem, 5vw, 4.25rem);
+      background-color: var(--color-piedra);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .solicitud-caja {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .solicitud-texto {
+      max-width: 56ch;
+    }
+
+    .solicitud-titulo {
+      font-family: var(--font-editorial);
+      font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+      font-weight: 400;
+      line-height: 1.18;
+      margin-top: 0.45rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .solicitud-desc {
+      font-size: 0.92rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.7;
+    }
+
+    /* ==========================================================================
+       7. CONFIANZA, AUTENTICIDAD Y DEVOLUCIONES
+       ========================================================================== */
+    .confianza {
+      padding-top: var(--espacio-seccion);
+      padding-bottom: var(--espacio-seccion);
+      background-color: var(--color-superficie);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .confianza-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .confianza-pilares {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.25rem;
+    }
+
+    .pilar {
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--color-borde);
+    }
+
+    .pilar-titulo {
+      font-family: var(--font-editorial);
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .pilar-texto {
+      font-size: 0.88rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       8. PIE DE PÁGINA (FOOTER)
+       ========================================================================== */
+    .footer {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+    }
+
+    .footer-contenido {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .footer-aviso {
+      font-size: 0.78rem;
+      color: var(--color-tinta-suave);
+      max-width: 58ch;
+      line-height: 1.6;
+    }
+
+    .footer-enlaces {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-tinta-suave);
+    }
+
+    .footer-enlaces a:hover {
+      color: var(--color-tinta);
+    }
+
+    /* ==========================================================================
+       8.1 BOTÓN FLOTANTE DE WHATSAPP
+       ========================================================================== */
+    .whatsapp-flotante {
+      position: fixed;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      z-index: 90;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.8rem 1.2rem;
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+      border: 1px solid var(--color-tinta);
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 24px rgba(20, 20, 19, 0.14);
+      transition: background-color var(--transicion), color var(--transicion), transform var(--transicion);
+    }
+
+    .whatsapp-flotante:hover {
+      background-color: var(--color-superficie);
+      color: var(--color-tinta);
+      transform: translateY(-2px);
+    }
+
+    .whatsapp-flotante svg {
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       9. DISEÑO RESPONSIVO (Tablets y Móviles)
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .confianza-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .categorias-grid,
+      .productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-contenido {
+        height: auto;
+        flex-wrap: wrap;
+        padding-top: 0.85rem;
+        padding-bottom: 0.85rem;
+        gap: 0.65rem 1rem;
+      }
+
+      .marca-texto {
+        font-size: 1.45rem;
+      }
+
+      .nav-lista {
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .nav-enlace {
+        font-size: 0.68rem;
+      }
+
+      .categorias-grid,
+      .productos-grid,
+      .confianza-pilares {
+        grid-template-columns: 1fr;
+      }
+    }
+  ">
+    /* ==========================================================================
+       1. VARIABLES DE DISEÑO (Personaliza colores, fuentes y espacios aquí)
+       ========================================================================== */
+    :root {
+      /* Colores principales */
+      --color-fondo: #FAF9F6;           /* Papel alabastro cálido */
+      --color-superficie: #FFFFFF;      /* Blanco puro para tarjetas */
+      --color-piedra: #F2EFE9;          /* Fondo suave para imágenes y acentos */
+      --color-tinta: #141413;           /* Negro carbón profundo para textos */
+      --color-tinta-suave: #5C5852;     /* Gris cálido para descripciones */
+      --color-borde: #E6E2DA;           /* Líneas divisorias sutiles */
+      --color-acento: #6E583E;          /* Bronce oscuro de alto contraste */
+
+      /* Tipografía */
+      --font-editorial: 'Cormorant Garamond', Georgia, serif;
+      --font-cuerpo: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Espaciado y medidas */
+      --ancho-maximo: 1200px;
+      --espacio-seccion: clamp(4rem, 7vw, 6.5rem);
+      --radio-borde: 2px;
+      --transicion: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       2. REINICIO Y ESTILOS BASE
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--color-fondo);
+      color: var(--color-tinta);
+      font-family: var(--font-cuerpo);
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      min-height: 1024px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .contenedor {
+      width: 100%;
+      max-width: var(--ancho-maximo);
+      margin: 0 auto;
+      padding-left: clamp(1.25rem, 4vw, 3rem);
+      padding-right: clamp(1.25rem, 4vw, 3rem);
+    }
+
+    .etiqueta-editorial {
+      font-family: var(--font-cuerpo);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-acento);
+    }
+
+    /* ==========================================================================
+       3. ENCABEZADO / NAVEGACIÓN MINIMALISTA
+       ========================================================================== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 249, 246, 0.94);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .header-contenido {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 1.5rem;
+    }
+
+    .marca {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .marca-texto {
+      font-family: var(--font-editorial);
+      font-size: 1.75rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      line-height: 1;
+    }
+
+    .nav-lista {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 2.25rem;
+    }
+
+    .nav-enlace {
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-tinta-suave);
+      transition: color var(--transicion);
+    }
+
+    .nav-enlace:hover {
+      color: var(--color-tinta);
+    }
+
+    /* ==========================================================================
+       4. PORTADA (HERO)
+       ========================================================================== */
+    .hero {
+      padding-top: clamp(3rem, 6vw, 5rem);
+      padding-bottom: var(--espacio-seccion);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .hero-texto {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .hero-titulo {
+      font-family: var(--font-editorial);
+      font-size: clamp(2.6rem, 4.8vw, 4.25rem);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--color-tinta);
+    }
+
+    .hero-titulo em {
+      font-style: italic;
+      color: var(--color-acento);
+    }
+
+    .hero-descripcion {
+      font-size: 1rem;
+      color: var(--color-tinta-suave);
+      max-width: 44ch;
+      line-height: 1.75;
+    }
+
+    .hero-acciones {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .boton-principal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      padding: 0.95rem 2rem;
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: 1px solid var(--color-tinta);
+      border-radius: var(--radio-borde);
+      transition: background-color var(--transicion), color var(--transicion);
+      cursor: pointer;
+    }
+
+    .boton-principal:hover {
+      background-color: transparent;
+      color: var(--color-tinta);
+    }
+
+    .hero-nota {
+      font-size: 0.8rem;
+      color: var(--color-tinta-suave);
+    }
+
+    .hero-imagen-marco {
+      background-color: var(--color-piedra);
+      border: 1px solid var(--color-borde);
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+    }
+
+    .hero-imagen-marco img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ==========================================================================
+       5. SECCIÓN DE CATEGORÍAS
+       ========================================================================== */
+    .categorias {
+      padding-top: var(--espacio-seccion);
+      padding-bottom: var(--espacio-seccion);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .seccion-cabecera {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .seccion-titulo {
+      font-family: var(--font-editorial);
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-top: 0.5rem;
+    }
+
+    .seccion-subtitulo {
+      font-size: 0.92rem;
+      color: var(--color-tinta-suave);
+      max-width: 42ch;
+    }
+
+    .categorias-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--color-borde);
+      border-left: 1px solid var(--color-borde);
+    }
+
+    .categoria-item {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.75rem;
+      padding: clamp(1.75rem, 3vw, 2.75rem);
+      background-color: var(--color-superficie);
+      border-right: 1px solid var(--color-borde);
+      border-bottom: 1px solid var(--color-borde);
+      transition: background-color var(--transicion);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .categoria-item:hover {
+      background-color: var(--color-piedra);
+    }
+
+    .categoria-numero {
+      font-family: var(--font-editorial);
+      font-size: 1.1rem;
+      color: var(--color-acento);
+    }
+
+    .categoria-nombre {
+      font-family: var(--font-editorial);
+      font-size: 1.75rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .categoria-desc {
+      font-size: 0.88rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.6;
+    }
+
+    .categoria-enlace {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-tinta);
+    }
+
+    /* ==========================================================================
+       6. CATÁLOGO DE PRODUCTOS (10 Esenciales)
+       ========================================================================== */
+    .catalogo {
+      padding-top: var(--espacio-seccion);
+      padding-bottom: var(--espacio-seccion);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    /* Filtros de categoría */
+    .filtros {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .filtro-btn {
+      padding: 0.6rem 1.25rem;
+      background-color: transparent;
+      color: var(--color-tinta-suave);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio-borde);
+      font-family: var(--font-cuerpo);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all var(--transicion);
+    }
+
+    .filtro-btn:hover,
+    .filtro-btn.activo {
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+      border-color: var(--color-tinta);
+    }
+
+    /* Rejilla de productos */
+    .productos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2.5rem 2rem;
+    }
+
+    .producto-card {
+      display: flex;
+      flex-direction: column;
+      background-color: var(--color-superficie);
+      border: 1px solid var(--color-borde);
+      transition: border-color var(--transicion);
+    }
+
+    .producto-card:hover {
+      border-color: var(--color-tinta);
+    }
+
+    .producto-card.oculto {
+      display: none;
+    }
+
+    .producto-imagen-wrap {
+      background-color: var(--color-piedra);
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .producto-imagen-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .producto-card:hover .producto-imagen-wrap img {
+      transform: scale(1.03);
+    }
+
+    .producto-info {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 1.5rem;
+      gap: 0.75rem;
+    }
+
+    .producto-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .producto-categoria {
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-acento);
+    }
+
+    .producto-plataforma {
+      font-size: 0.68rem;
+      color: var(--color-tinta-suave);
+    }
+
+    .producto-titulo {
+      font-family: var(--font-editorial);
+      font-size: 1.45rem;
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--color-tinta);
+    }
+
+    .producto-descripcion {
+      font-size: 0.875rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .boton-producto {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-top: 0.75rem;
+      padding: 0.85rem 1.25rem;
+      background-color: transparent;
+      color: var(--color-tinta);
+      border: 1px solid var(--color-tinta);
+      border-radius: var(--radio-borde);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transition: background-color var(--transicion), color var(--transicion);
+    }
+
+    .boton-producto:hover {
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+    }
+
+    /* ==========================================================================
+       6.1 APARTADO DE RECOMENDACIÓN PERSONALIZADA ("¿No encontraste tu producto?")
+       ========================================================================== */
+    .solicitud-personalizada {
+      padding-top: clamp(3rem, 5vw, 4.25rem);
+      padding-bottom: clamp(3rem, 5vw, 4.25rem);
+      background-color: var(--color-piedra);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .solicitud-caja {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .solicitud-texto {
+      max-width: 56ch;
+    }
+
+    .solicitud-titulo {
+      font-family: var(--font-editorial);
+      font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+      font-weight: 400;
+      line-height: 1.18;
+      margin-top: 0.45rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .solicitud-desc {
+      font-size: 0.92rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.7;
+    }
+
+    /* ==========================================================================
+       7. CONFIANZA, AUTENTICIDAD Y DEVOLUCIONES
+       ========================================================================== */
+    .confianza {
+      padding-top: var(--espacio-seccion);
+      padding-bottom: var(--espacio-seccion);
+      background-color: var(--color-superficie);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    .confianza-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .confianza-pilares {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2.25rem;
+    }
+
+    .pilar {
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--color-borde);
+    }
+
+    .pilar-titulo {
+      font-family: var(--font-editorial);
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .pilar-texto {
+      font-size: 0.88rem;
+      color: var(--color-tinta-suave);
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       8. PIE DE PÁGINA (FOOTER)
+       ========================================================================== */
+    .footer {
+      padding-top: 3rem;
+      padding-bottom: 3rem;
+    }
+
+    .footer-contenido {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .footer-aviso {
+      font-size: 0.78rem;
+      color: var(--color-tinta-suave);
+      max-width: 58ch;
+      line-height: 1.6;
+    }
+
+    .footer-enlaces {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 1.5rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-tinta-suave);
+    }
+
+    .footer-enlaces a:hover {
+      color: var(--color-tinta);
+    }
+
+    /* ==========================================================================
+       8.1 BOTÓN FLOTANTE DE WHATSAPP
+       ========================================================================== */
+    .whatsapp-flotante {
+      position: fixed;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      z-index: 90;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.8rem 1.2rem;
+      background-color: var(--color-tinta);
+      color: var(--color-superficie);
+      border: 1px solid var(--color-tinta);
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 24px rgba(20, 20, 19, 0.14);
+      transition: background-color var(--transicion), color var(--transicion), transform var(--transicion);
+    }
+
+    .whatsapp-flotante:hover {
+      background-color: var(--color-superficie);
+      color: var(--color-tinta);
+      transform: translateY(-2px);
+    }
+
+    .whatsapp-flotante svg {
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       9. DISEÑO RESPONSIVO (Tablets y Móviles)
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .confianza-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .categorias-grid,
+      .productos-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-contenido {
+        height: auto;
+        flex-wrap: wrap;
+        padding-top: 0.85rem;
+        padding-bottom: 0.85rem;
+        gap: 0.65rem 1rem;
+      }
+
+      .marca-texto {
+        font-size: 1.45rem;
+      }
+
+      .nav-lista {
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .nav-enlace {
+        font-size: 0.68rem;
+      }
+
+      .categorias-grid,
+      .productos-grid,
+      .confianza-pilares {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       ENCABEZADO PRINCIPAL
+       ======================================================================== -->
+  <header class="header">
+    <div class="contenedor header-contenido">
+      <a href="#inicio" class="marca" aria-label="Inicio VÉRA">
+        <!-- Monograma minimalista en SVG puro -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 5L12 19L20 5" stroke="#141413" stroke-width="1.35" stroke-linecap="square"></path>
+          <path d="M8.5 5L12 11.5L15.5 5" stroke="#8C7355" stroke-width="1.15" stroke-linecap="square"></path>
+        </svg>
+        <span class="marca-texto">VÉRA</span>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-lista">
+          <li><a href="#categorias" class="nav-enlace">Categorías</a></li>
+          <li><a href="#productos" class="nav-enlace">Productos</a></li>
+          <li><a href="#garantia" class="nav-enlace">Garantía</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         PORTADA (HERO)
+         ====================================================================== -->
+    <section id="inicio" class="hero">
+      <div class="contenedor hero-grid">
+        <div class="hero-texto">
+          <span class="etiqueta-editorial">Selección Curada · Todo el Año</span>
+          <h1 class="hero-titulo">Esenciales <em>atemporales</em>, elegidos por su calidad.</h1>
+          <p class="hero-descripcion">
+            Una colección limitada de artículos originales en tecnología, ropa y accesorios.
+            Sin modas pasajeras: solo productos probados, disponibles directamente en plataformas oficiales.
+          </p>
+          <div class="hero-acciones">
+            <a href="#productos" class="boton-principal">
+              <span>Explorar selección</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <span class="hero-nota">Productos verificados · Compra directa</span>
+          </div>
+        </div>
+
+        <div class="hero-imagen-marco">
+          <img src="img-vera-1.jpg" alt="Selección minimalista de audífonos, reloj clásico y textiles esenciales">
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN DE CATEGORÍAS
+         Cómo agregar una categoría nueva:
+         1. Copia uno de los botones <button class="categoria-item" ...>
+         2. Cambia el valor de onclick="filtrarProductos('nueva-categoria')"
+         3. Añade un botón equivalente en la barra de .filtros más abajo.
+         ====================================================================== -->
+    <section id="categorias" class="categorias">
+      <div class="contenedor">
+        <div class="seccion-cabecera">
+          <div>
+            <span class="etiqueta-editorial">Departamentos</span>
+            <h2 class="seccion-titulo">Categorías esenciales</h2>
+          </div>
+          <p class="seccion-subtitulo">
+            Selecciona una categoría para filtrar los productos disponibles o explora la colección completa.
+          </p>
+        </div>
+
+        <div class="categorias-grid">
+          <!-- Categoría 1: Tecnología -->
+          <button type="button" class="categoria-item" onclick="irACategoria(&#39;tecnologia&#39;)">
+            <div>
+              <span class="categoria-numero">01</span>
+              <h3 class="categoria-nombre">Tecnología</h3>
+              <p class="categoria-desc">Audifonos, carga magnética y dispositivos de uso diario.</p>
+            </div>
+            <span class="categoria-enlace">Ver productos →</span>
+          </button>
+
+          <!-- Categoría 2: Ropa -->
+          <button type="button" class="categoria-item" onclick="irACategoria(&#39;ropa&#39;)">
+            <div>
+              <span class="categoria-numero">02</span>
+              <h3 class="categoria-nombre">Ropa</h3>
+              <p class="categoria-desc">Prendas para hombre y mujer para cualquier ocasión y temporada.</p>
+            </div>
+            <span class="categoria-enlace">Ver productos →</span>
+          </button>
+
+          <!-- Categoría 3: Calzado -->
+          <button type="button" class="categoria-item" onclick="irACategoria(&#39;calzado&#39;)">
+            <div>
+              <span class="categoria-numero">03</span>
+              <h3 class="categoria-nombre">Calzado</h3>
+              <p class="categoria-desc">Cualquier tipo de calzado para hombre y mujer para todo tipo de estilo.</p>
+            </div>
+            <span class="categoria-enlace">Ver productos →</span>
+          </button>
+
+          <!-- Categoría 4: Accesorios -->
+          <button type="button" class="categoria-item" onclick="irACategoria(&#39;accesorios&#39;)">
+            <div>
+              <span class="categoria-numero">04</span>
+              <h3 class="categoria-nombre">Accesorios</h3>
+              <p class="categoria-desc">Piezas funcionales para hombre y mujer: piel genuina, óptica polarizada y relojería.</p>
+            </div>
+            <span class="categoria-enlace">Ver productos →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CATÁLOGO DE PRODUCTOS (10 ARTÍCULOS CURADOS)
+         ======================================================================
+         GUÍA RÁPIDA PARA AGREGAR MÁS PRODUCTOS:
+         1. Copia cualquier bloque <article class="producto-card" ...> completo.
+         2. Cambia data-categoria="tecnologia" (o "ropa" o "accesorios").
+         3. Cambia la ruta de la imagen en <img src="..."> por tu nueva foto.
+         4. Actualiza el título, la descripción breve y la plataforma.
+         5. Reemplaza el enlace en href="TU_LINK_DE_AFILIADO" con tu URL real
+            de MercadoLibre o TikTok Shop.
+         ====================================================================== -->
+    <section id="productos" class="catalogo">
+      <div class="contenedor">
+        <div class="seccion-cabecera">
+          <div>
+            <span class="etiqueta-editorial">Catálogo Seleccionado</span>
+            <h2 class="seccion-titulo">Los esenciales</h2>
+          </div>
+
+          <!-- Botones de filtro por categoría -->
+          <div class="filtros" role="tablist" aria-label="Filtrar productos por categoría">
+            <button type="button" class="filtro-btn activo" data-filtro="todos" onclick="filtrarProductos(&#39;todos&#39;, this)">Todos</button>
+            <button type="button" class="filtro-btn" data-filtro="tecnologia" onclick="filtrarProductos(&#39;tecnologia&#39;, this)">Tecnología</button>
+            <button type="button" class="filtro-btn" data-filtro="ropa" onclick="filtrarProductos(&#39;ropa&#39;, this)">Ropa</button>
+            <button type="button" class="filtro-btn" data-filtro="calzado" onclick="filtrarProductos(&#39;calzado&#39;, this)">Calzado</button>
+            <button type="button" class="filtro-btn" data-filtro="accesorios" onclick="filtrarProductos(&#39;accesorios&#39;, this)">Accesorios</button>
+          </div>
+        </div>
+
+        <div class="productos-grid">
+
+          <!-- Tecnología -->
+          <article class="producto-card" data-categoria="tecnologia">
+            <div class="producto-imagen-wrap">
+              <img src="airpods-pro-3.jpg" alt="Audífonos inalámbricos con cancelación de ruido">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Tecnología</span>
+                <span class="producto-plataforma">MercadoLibre <br />OFICIAL DE APPLE</span>
+              </div>
+              <h3 class="producto-titulo">AirPods Pro 3</h3>
+              <p class="producto-descripcion">
+                Audífonos AirPods Pro 3, color blanco con cancelación de ruido.
+              </p>
+              <!-- Pega aquí tu link de afiliado real en href -->
+              <a href="https://meli.la/1ynyoK8" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="tecnologia">
+            <div class="producto-imagen-wrap">
+              <img src="power-bank-10000mAh.jpeg" alt="Power Bank Magnético 10,000mAh">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Tecnología</span>
+                <span class="producto-plataforma">Mercado Libre</span>
+              </div>
+              <h3 class="producto-titulo">Power Bank Magnético de 10,000mAh</h3>
+              <p class="producto-descripcion">
+                Power Bank de carga rápida 22.5w, Magsafe para iPhone y Samsung.
+              </p>
+              <a href="https://meli.la/1syvSXQ" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="tecnologia">
+            <div class="producto-imagen-wrap">
+              <img src="smartwatch-haylou.jpeg" alt="Reloj inteligente Haylou">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Tecnología</span>
+                <span class="producto-plataforma">MercadoLibre</span>
+              </div>
+              <h3 class="producto-titulo">Smartwatch Haylou</h3>
+              <p class="producto-descripcion">
+                Smartwatch HAYLOU Solar Ultra, pantalla AMOLED HD y batería de larga duración.
+              </p>
+              <a href="https://meli.la/1SRr5HW" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="tecnologia">
+            <div class="producto-imagen-wrap">
+              <img src="tapas-antipolvo.jpeg" alt="Tapas antipolvo para celular">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Tecnología</span>
+                <span class="producto-plataforma">SHEIN</span>
+              </div>
+              <h3 class="producto-titulo">4 tapas antipolvo USB-Type C</h3>
+              <p class="producto-descripcion">
+                Tapas protectoras de puerto de carga USB-C.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvblojdem10?ismg_ol=C4aDzdXIDJP_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="tecnologia">
+            <div class="producto-imagen-wrap">
+              <img src="estacion-de-carga-inalambrica.jpeg" alt="Estación carga rápida inalámbrica">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Tecnología</span>
+                <span class="producto-plataforma">SHEIN</span>
+              </div>
+              <h3 class="producto-titulo">Estación carga rápida inalámbrica</h3>
+              <p class="producto-descripcion">
+                Soporte de carga inalámbrica magnética plegable 4 en 1.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvc68fymhhz?ismg_ol=4vrHyKqSPRr_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="tecnologia">
+            <div class="producto-imagen-wrap">
+              <img src="cargador-20w.jpeg" alt="Estación carga rápida inalámbrica">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Tecnología</span>
+                <span class="producto-plataforma">SHEIN</span>
+              </div>
+              <h3 class="producto-titulo">Juego de carga rápida de 20W</h3>
+              <p class="producto-descripcion">
+                Cargador de pared USB-C + cable USB-C a Tipo C.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvcmgh3zfhq?ismg_ol=AG9y6aU5qBT_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- =========== ROPA ========== -->
+          <article class="producto-card" data-categoria="ropa">
+            <div class="producto-imagen-wrap">
+              <img src="sudadera-daypath.jpeg" alt="Daypath sudadera">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Ropa</span>
+                <span class="producto-plataforma">Shein</span>
+              </div>
+              <h3 class="producto-titulo">Daypath sudadera</h3>
+              <p class="producto-descripcion">
+                Sudadera de manga larga casual para hombre.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvfp82knq6v?ismg_ol=96eJ1QEALJH_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="ropa">
+            <div class="producto-imagen-wrap">
+              <img src="sudadera-hombre-manify.jpeg" alt="Manfinity Homme Sudadera">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Ropa</span>
+                <span class="producto-plataforma">Shein</span>
+              </div>
+              <h3 class="producto-titulo">Manfinity Homme Sudadera</h3>
+              <p class="producto-descripcion">
+                Sudadera con capucha de felpa con cordón.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvg82t7elp1?ismg_ol=2TYb3rUwIq4_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="ropa">
+            <div class="producto-imagen-wrap">
+              <img src="sueter-mujer-amarillo.jpeg" alt="Sueter para mujer">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Ropa</span>
+                <span class="producto-plataforma">Shein</span>
+              </div>
+              <h3 class="producto-titulo">Sueter para mujer</h3>
+              <p class="producto-descripcion">
+                Sueter con cuello redondo y bordado.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvggwh6i13j?ismg_ol=1FPl2oP3002_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="ropa">
+            <div class="producto-imagen-wrap">
+              <img src="conjunto-para-mujer.jpeg" alt="Conjunto casual para mujer">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Ropa</span>
+                <span class="producto-plataforma">Shein</span>
+              </div>
+              <h3 class="producto-titulo">Conjunto casual para mujer</h3>
+              <p class="producto-descripcion">
+                Conjunto de 2 piezas de estilo casual para mujer.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvgnz061t7u?ismg_ol=1xdy6qaWYFw_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="ropa">
+            <div class="producto-imagen-wrap">
+              <img src="chaleco-mujer.jpeg" alt="INAWLY Chaleco">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Ropa</span>
+                <span class="producto-plataforma">Shein</span>
+              </div>
+              <h3 class="producto-titulo">INAWLY Chaleco</h3>
+              <p class="producto-descripcion">
+                Chaleco de mujer casual de cuello redondo, unicolor, con dobladillo dividido.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvgxibjncwr?ismg_ol=GQkRrAy0mBS_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- ============= Calzado ===============-->
+
+          <article class="producto-card" data-categoria="calzado">
+            <div class="producto-imagen-wrap">
+              <img src="zapatillas-birken.jpeg" alt="Birken Zapatillas casuales">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Calzado</span>
+                <span class="producto-plataforma">Shopee</span>
+              </div>
+              <h3 class="producto-titulo">Birken Zapatillas casuales</h3>
+              <p class="producto-descripcion">
+                Zapatillas Birken casuales para hombre y mujer.
+              </p>
+              <a href="https://s.shopee.com.mx/8fV6o3KY6S" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="calzado">
+            <div class="producto-imagen-wrap">
+              <img src="tenis-hombre.jpeg" alt="Tenis para hombre">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Calzado</span>
+                <span class="producto-plataforma">Shein</span>
+              </div>
+              <h3 class="producto-titulo">Tenis para hombre</h3>
+              <p class="producto-descripcion">
+                Calzado casual skate deportivo para gimnasio y uso diario.
+              </p>
+              <a href="https://onelink.shein.com/65/6cvfx8531mr4?ismg_ol=IT8FZaOJW3k_01_KOC-C" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- ============= Accesorios ============== -->
+          <article class="producto-card" data-categoria="accesorios">
+            <div class="producto-imagen-wrap">
+              <img src="cartera-LV.jpeg" alt="Cartera para hombre Louis Vuitton">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Accesorios</span>
+                <span class="producto-plataforma">Shopee</span>
+              </div>
+              <h3 class="producto-titulo">Cartera para hombre Louis Vuitton</h3>
+              <p class="producto-descripcion">
+                Cartera corta de cuero para hombre.
+              </p>
+              <a href="https://s.shopee.com.mx/7fcZayT87s" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="accesorios">
+            <div class="producto-imagen-wrap">
+              <img src="gorra-ax.jpeg" alt="Gorra AX de béisbol bordada">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Accesorios</span>
+                <span class="producto-plataforma">Shopee</span>
+              </div>
+              <h3 class="producto-titulo">Gorra AX de béisbol bordada</h3>
+              <p class="producto-descripcion">
+                Armani Exchange gorra bordada.
+              </p>
+              <a href="https://s.shopee.com.mx/6q3Sc5FfCP" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="producto-card" data-categoria="accesorios">
+            <div class="producto-imagen-wrap">
+              <img src="reloj-casio.jpeg" alt="Reloj CASIO G-SHOCK GM-2100">
+            </div>
+            <div class="producto-info">
+              <div class="producto-meta">
+                <span class="producto-categoria">Accesorios</span>
+                <span class="producto-plataforma">Shopee</span>
+              </div>
+              <h3 class="producto-titulo">Reloj CASIO G-SHOCK GM-2100</h3>
+              <p class="producto-descripcion">
+                Reloj impermeable CASIO para hombre.
+              </p>
+              <a href="https://s.shopee.com.mx/9ARNOh36Ll" target="_blank" rel="noopener noreferrer" class="boton-producto">
+                <span>Ver producto</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         APARTADO DE ASESORÍA PERSONALIZADA ("¿No encontraste tu producto?")
+         Reemplaza "5210000000000" por tu número de WhatsApp con código de país
+         ====================================================================== -->
+    <section id="asesoria" class="solicitud-personalizada">
+      <div class="contenedor solicitud-caja">
+        <div class="solicitud-texto">
+          <span class="etiqueta-editorial">Asesoría Directa</span>
+          <h2 class="solicitud-titulo">¿No encontraste tu producto? Contáctame.</h2>
+          <p class="solicitud-desc">
+            Si buscas un artículo específico que aún no está publicado aquí, escríbeme. Puedo investigar opciones originales en alguna plataforma de confianza, darte mi punto de vista honesto y enviarte mi recomendación directa.
+          </p>
+        </div>
+
+        <a href="https://wa.me/525546481206?text=Hola%2C%20no%20encontr%C3%A9%20un%20producto%20en%20tu%20cat%C3%A1logo%20y%20me%20gustar%C3%ADa%20tu%20recomendaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="boton-principal">
+          <span>Pedir recomendación</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN DE CONFIANZA, AUTENTICIDAD Y DEVOLUCIONES
+         ====================================================================== -->
+    <section id="garantia" class="confianza">
+      <div class="contenedor confianza-grid">
+        <div>
+          <span class="etiqueta-editorial">Respaldo y Confianza</span>
+          <h2 class="seccion-titulo">Compra directa en plataformas oficiales</h2>
+          <p class="seccion-subtitulo" style="margin-top: 1rem;">
+            No procesamos pagos en este sitio. Cada botón te dirige de forma segura al producto oficial.
+          </p>
+        </div>
+
+        <div class="confianza-pilares">
+          <div class="pilar">
+            <h3 class="pilar-titulo">100% Reales y Originales</h3>
+            <p class="pilar-texto">
+              Cada artículo pertenece a tiendas verificadas y marcas reconocidas dentro de la plataforma digital, garantizando autenticidad de fábrica.
+            </p>
+          </div>
+
+          <div class="pilar">
+            <h3 class="pilar-titulo">Convenio de Devolución</h3>
+            <p class="pilar-texto">
+              Al comprar desde nuestros enlaces cuentas con la garantía de devolución oficial de cada plataforma, siempre que se cumplan sus políticas y plazos vigentes.
+            </p>
+          </div>
+
+          <div class="pilar">
+            <h3 class="pilar-titulo">Pago y Envío Protegido</h3>
+            <p class="pilar-texto">
+              Tu pago, seguimiento de paquete y protección al comprador quedan 100% resguardados por el sistema oficial de la plataforma donde elijas comprar.
+            </p>
+          </div>
+
+          <div class="pilar">
+            <h3 class="pilar-titulo">Selección Sin Relleno</h3>
+            <p class="pilar-texto">
+              Publicamos únicamente productos de alta rotación y calidad comprobada que funcionan en cualquier época del año, sin catálogos interminables.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       PIE DE PÁGINA
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="contenedor footer-contenido">
+      <div>
+        <span class="marca-texto" style="font-size: 1.25rem;">VÉRA</span>
+      </div>
+
+      <div class="footer-enlaces">
+        <a href="#inicio">Portada</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#productos">Productos</a>
+        <a href="#garantia">Garantía</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       BOTÓN FLOTANTE DE WHATSAPP
+       Reemplaza "5210000000000" por tu número con código de país (sin signos)
+       ======================================================================== -->
+  <a href="https://wa.me/525546481206?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20un%20producto%20de%20V%C3%89RA" target="_blank" rel="noopener noreferrer" class="whatsapp-flotante" aria-label="Contactar por WhatsApp">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- ========================================================================
+       SCRIPT LIGERO EN JAVASCRIPT PURO PARA FILTRAR CATEGORÍAS
+       ======================================================================== -->
+  <script>
+    function filtrarProductos(categoria, botonActivo) {
+      // 1. Actualiza el botón activo en la barra de filtros
+      var botones = document.querySelectorAll('.filtro-btn');
+      botones.forEach(function (btn) {
+        btn.classList.remove('activo');
+      });
+
+      if (botonActivo) {
+        botonActivo.classList.add('activo');
+      } else {
+        var btnObjetivo = document.querySelector('.filtro-btn[data-filtro="' + categoria + '"]');
+        if (btnObjetivo) btnObjetivo.classList.add('activo');
+      }
+
+      // 2. Muestra u oculta las tarjetas según su atributo data-categoria
+      var tarjetas = document.querySelectorAll('.producto-card');
+      tarjetas.forEach(function (tarjeta) {
+        if (categoria === 'todos' || tarjeta.getAttribute('data-categoria') === categoria) {
+          tarjeta.classList.remove('oculto');
+        } else {
+          tarjeta.classList.add('oculto');
+        }
+      });
+    }
+
+    function irACategoria(categoria) {
+      filtrarProductos(categoria);
+      var seccion = document.getElementById('productos');
+      if (seccion) {
+        seccion.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+
+
+</body></html>
